@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - ".github/import/SIGN-AI-2.bundle"
+      - ".github/workflows/import-sign-ai-2.yml"
 
 permissions:
   contents: write
@@ -23,7 +24,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: npm
 
       - name: Import SIGN AI 2.0 Git history
         run: |
