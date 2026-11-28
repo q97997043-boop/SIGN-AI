@@ -1,0 +1,47 @@
+name: Import and deploy SIGN AI 2.0
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/import/SIGN-AI-2.bundle"
+
+permissions:
+  contents: write
+
+jobs:
+  import-build-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Import SIGN AI 2.0 Git history
+        run: |
+          base64 --decode .github/import/SIGN-AI-2.bundle > /tmp/sign-ai-2.bundle
+          git fetch /tmp/sign-ai-2.bundle refs/heads/sign-ai-2:refs/remotes/import/sign-ai-2
+          git merge --no-edit refs/remotes/import/sign-ai-2
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck, lint, and unit tests
+        run: npm run check
+
+      - name: Production build
+        run: npm run build
+
+      - name: Publish tested app to main
+        run: |
+          git rm .github/import/SIGN-AI-2.bundle .github/workflows/import-sign-ai-2.yml
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Deploy tested SIGN AI 2.0"
+          git push origin HEAD:main
