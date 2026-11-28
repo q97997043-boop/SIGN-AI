@@ -1,0 +1,1016 @@
+{
+ "schemaVersion": 2,
+ "updatedAt": "2026-11-28",
+ "notice": "Qoralama roʻyxat. Hech bir yozuvda video yoki gloss yoʻq — ular faqat ekspert tasdigʻi va litsenziya bilan admin panel orqali qoʻshiladi.",
+ "entries": [
+  {
+   "id": "salom",
+   "phrase": "Salom",
+   "aliases": [
+    "assalomu alaykum"
+   ],
+   "gloss": null,
+   "meaning": "Salomlashish",
+   "category": "salomlashish",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "xayr",
+   "phrase": "Xayr",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Xayrlashish",
+   "category": "salomlashish",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "rahmat",
+   "phrase": "Rahmat",
+   "aliases": [
+    "katta rahmat"
+   ],
+   "gloss": null,
+   "meaning": "Minnatdorchilik",
+   "category": "salomlashish",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "kechirasiz",
+   "phrase": "Kechirasiz",
+   "aliases": [
+    "uzr"
+   ],
+   "gloss": null,
+   "meaning": "Uzr soʻrash yoki eʼtiborni jalb qilish",
+   "category": "salomlashish",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "iltimos",
+   "phrase": "Iltimos",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Muloyim iltimos",
+   "category": "asosiy",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "ha",
+   "phrase": "Ha",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Tasdiq",
+   "category": "asosiy",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "yoq",
+   "phrase": "Yoʻq",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Inkor",
+   "category": "asosiy",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "yaxshi",
+   "phrase": "Yaxshi",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Holat, baho",
+   "category": "asosiy",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "ism",
+   "phrase": "Ism",
+   "aliases": [
+    "ismingiz",
+    "ismim"
+   ],
+   "gloss": null,
+   "meaning": "Kishining ismi",
+   "category": "savollar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "nima",
+   "phrase": "Nima",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Soʻroq soʻzi",
+   "category": "savollar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "qanday",
+   "phrase": "Qanday",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Soʻroq soʻzi",
+   "category": "savollar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "qayerda",
+   "phrase": "Qayerda",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Soʻroq soʻzi",
+   "category": "savollar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "yordam",
+   "phrase": "Yordam",
+   "aliases": [
+    "yordam bering"
+   ],
+   "gloss": null,
+   "meaning": "Yordam soʻrash yoki taklif qilish",
+   "category": "ehtiyojlar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "suv",
+   "phrase": "Suv",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Ichimlik suvi",
+   "category": "ehtiyojlar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "shifokor",
+   "phrase": "Shifokor",
+   "aliases": [
+    "doktor",
+    "vrach"
+   ],
+   "gloss": null,
+   "meaning": "Tibbiyot xodimi",
+   "category": "ehtiyojlar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "ona",
+   "phrase": "Ona",
+   "aliases": [
+    "onam"
+   ],
+   "gloss": null,
+   "meaning": "Oila aʼzosi",
+   "category": "oila",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "ota",
+   "phrase": "Ota",
+   "aliases": [
+    "otam"
+   ],
+   "gloss": null,
+   "meaning": "Oila aʼzosi",
+   "category": "oila",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "maktab",
+   "phrase": "Maktab",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Taʼlim muassasasi",
+   "category": "joylar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "uy",
+   "phrase": "Uy",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Yashash joyi",
+   "category": "joylar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "bugun",
+   "phrase": "Bugun",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Vaqt",
+   "category": "vaqt",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "ertaga",
+   "phrase": "Ertaga",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Vaqt",
+   "category": "vaqt",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "men",
+   "phrase": "Men",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Olmosh",
+   "category": "olmoshlar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "siz",
+   "phrase": "Siz",
+   "aliases": [
+    "sizga",
+    "sizni"
+   ],
+   "gloss": null,
+   "meaning": "Olmosh (hurmat)",
+   "category": "olmoshlar",
+   "kind": "word",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-a",
+   "phrase": "A",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «A»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-b",
+   "phrase": "B",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «B»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-d",
+   "phrase": "D",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «D»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-e",
+   "phrase": "E",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «E»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-f",
+   "phrase": "F",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «F»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-g",
+   "phrase": "G",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «G»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-h",
+   "phrase": "H",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «H»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-i",
+   "phrase": "I",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «I»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-j",
+   "phrase": "J",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «J»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-k",
+   "phrase": "K",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «K»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-l",
+   "phrase": "L",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «L»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-m",
+   "phrase": "M",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «M»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-n",
+   "phrase": "N",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «N»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-o",
+   "phrase": "O",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «O»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-p",
+   "phrase": "P",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «P»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-q",
+   "phrase": "Q",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Q»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-r",
+   "phrase": "R",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «R»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-s",
+   "phrase": "S",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «S»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-t",
+   "phrase": "T",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «T»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-u",
+   "phrase": "U",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «U»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-v",
+   "phrase": "V",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «V»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-x",
+   "phrase": "X",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «X»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-y",
+   "phrase": "Y",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Y»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-z",
+   "phrase": "Z",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Z»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-o-apos",
+   "phrase": "Oʻ",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Oʻ»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-g-apos",
+   "phrase": "Gʻ",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Gʻ»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-sh",
+   "phrase": "Sh",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Sh»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-ch",
+   "phrase": "Ch",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Ch»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  },
+  {
+   "id": "dactyl-ng",
+   "phrase": "Ng",
+   "aliases": [],
+   "gloss": null,
+   "meaning": "Daktil harfi «Ng»",
+   "category": "daktil",
+   "kind": "dactyl",
+   "sourceId": "signai-worklist",
+   "license": {
+    "name": "Belgilanmagan (video yoʻq)",
+    "allowsRedistribution": false,
+    "allowsTraining": false
+   },
+   "attribution": "",
+   "status": "draft",
+   "dateAdded": "2026-11-28",
+   "variants": []
+  }
+ ]
+}

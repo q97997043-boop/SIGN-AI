@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+coverage
+.env*.local
+.env
+*.tsbuildinfo
+public/mediapipe/wasm
+public/models/*.task
+.DS_Store
+playwright-report
+test-results

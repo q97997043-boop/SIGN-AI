@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "intro",
+      "title": "Imo-ishora tili haqida",
+      "kind": "text",
+      "body": [
+        "Imo-ishora tili — oʻz lugʻati va grammatikasiga ega toʻliq til. U ogʻzaki tilning qoʻl bilan koʻrsatilgan nusxasi emas.",
+        "Belgining maʼnosi qoʻl shakli, belgi bajariladigan joy, harakat, kaft yoʻnalishi hamda yuz ifodasi va bosh harakatlari orqali beriladi.",
+        "Har bir mamlakatning imo-ishora tili alohida. Boshqa davlat imo-ishora tilidagi belgilar Oʻzbek imo-ishora tili belgisi oʻrnida ishlatilmasligi kerak.",
+        "Daktil (barmoq alifbosi) asosan ismlar, joy nomlari va maxsus atamalarni harflab koʻrsatish uchun ishlatiladi; u toʻliq imo-ishora oʻrnini bosmaydi."
+      ]
+    },
+    {
+      "id": "etiquette",
+      "title": "Muloqot boʻyicha amaliy maslahatlar",
+      "kind": "text",
+      "body": [
+        "Suhbatdoshingizga yuzma-yuz turing va yorugʻ joyda gaplashing.",
+        "Agar suhbatdosh lablaringizni oʻqisa, ogʻzingizni toʻsmang va odatdagidek, aniq gapiring — baqirish shart emas.",
+        "Tushunmovchilik boʻlsa, yozma matndan foydalaning. SIGN AI dagi «Katta koʻrsatish» tugmasi shu uchun.",
+        "Muhim, tibbiy yoki huquqiy suhbatlar uchun malakali imo-ishora tili tarjimonini taklif qiling."
+      ]
+    },
+    { "id": "dactyl", "title": "Daktil alifbosi", "kind": "dactyl" },
+    { "id": "greetings", "title": "Salomlashish", "kind": "entries", "category": "salomlashish" },
+    { "id": "basics", "title": "Asosiy soʻzlar", "kind": "entries", "category": "asosiy" },
+    { "id": "questions", "title": "Savollar", "kind": "entries", "category": "savollar" },
+    { "id": "needs", "title": "Ehtiyojlar", "kind": "entries", "category": "ehtiyojlar" }
+  ]
+}

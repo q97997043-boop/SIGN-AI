@@ -1,0 +1,60 @@
+{
+ "schemaVersion": 2,
+ "updatedAt": "2026-11-28",
+ "notice": "Ibora shablonlari qoralama: glossSequence boʻsh. Gloss ketma-ketligini faqat Oʻzbek imo-ishora tili mutaxassisi kiritadi.",
+ "templates": [
+  {
+   "id": "tpl-salomlashish",
+   "patterns": [
+    "assalomu alaykum",
+    "salom"
+   ],
+   "glossSequence": [],
+   "status": "draft",
+   "notes": "Gloss ketma-ketligi ekspert tomonidan kiritilishi kerak."
+  },
+  {
+   "id": "tpl-ism-soroq",
+   "patterns": [
+    "ismingiz nima",
+    "sizning ismingiz nima",
+    "ismingiz kim"
+   ],
+   "glossSequence": [],
+   "status": "draft",
+   "notes": "Gloss ketma-ketligi ekspert tomonidan kiritilishi kerak."
+  },
+  {
+   "id": "tpl-yordam-taklif",
+   "patterns": [
+    "sizga qanday yordam bera olaman",
+    "qanday yordam bera olaman",
+    "sizga qanday yordam beray"
+   ],
+   "glossSequence": [],
+   "status": "draft",
+   "notes": "Gloss ketma-ketligi ekspert tomonidan kiritilishi kerak."
+  },
+  {
+   "id": "tpl-hol-soroq",
+   "patterns": [
+    "yaxshimisiz",
+    "assalomu alaykum yaxshimisiz",
+    "qalaysiz"
+   ],
+   "glossSequence": [],
+   "status": "draft",
+   "notes": "Gloss ketma-ketligi ekspert tomonidan kiritilishi kerak."
+  },
+  {
+   "id": "tpl-rahmat",
+   "patterns": [
+    "rahmat",
+    "katta rahmat"
+   ],
+   "glossSequence": [],
+   "status": "draft",
+   "notes": "Gloss ketma-ketligi ekspert tomonidan kiritilishi kerak."
+  }
+ ]
+}

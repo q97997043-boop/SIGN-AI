@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 2,
+ "sources": [
+  {
+   "id": "signai-worklist",
+   "name": "SIGN AI ishchi roʻyxati",
+   "licenseFinding": "Ichki soʻzlar roʻyxati; video yoki gloss yoʻq.",
+   "reuseStatus": "permitted",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "imo-ishora-uz",
+   "name": "imo-ishora.uz — UzSL platformasi",
+   "url": "https://imo-ishora.uz/",
+   "operator": "«SHAROIT PLYUS» nogironlar jamoat birlashmasi (Toshkent)",
+   "licenseFinding": "Sahifa pastida «© 2026. Barcha huquqlar himoyalangan». Litsenziya, foydalanish shartlari yoki API topilmadi. 2000+ belgi va video namoyishlari eʼlon qilingan.",
+   "reuseStatus": "permission-required",
+   "checkedAt": "2026-11-28",
+   "notes": "Hamkorlik va yozma ruxsat soʻrash uchun eng muhim manba. Aloqa: imoishora.uz@gmail.com"
+  },
+  {
+   "id": "sharoitplus-uz",
+   "name": "sharoitplus.uz",
+   "url": "https://sharoitplus.uz/",
+   "licenseFinding": "Tekshiruv vaqtida sayt ochilmadi (server xatosi). Litsenziya aniqlanmadi.",
+   "reuseStatus": "unknown",
+   "checkedAt": "2026-11-28",
+   "notes": "imo-ishora.uz operatori bilan bogʻliq boʻlishi mumkin — qayta tekshirish kerak."
+  },
+  {
+   "id": "handex-uz",
+   "name": "handex.uz",
+   "url": "https://handex.uz/",
+   "licenseFinding": "Sahifadan mazmun oʻqib boʻlmadi (faqat sarlavha). Litsenziya aniqlanmadi.",
+   "reuseStatus": "unknown",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "remu-uz",
+   "name": "Remu (remu.uz)",
+   "url": "https://www.remu.uz/",
+   "licenseFinding": "«© 2026 Barcha huquqlar himoyalangan». API yoki ochiq litsenziya koʻrsatilmagan. 5000+ soʻzli video lugʻat, 3D avatar tarjimon eʼlon qilingan.",
+   "reuseStatus": "permission-required",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzslr-isolated-dynamic",
+   "name": "akkomron/uzslr-isolated-dynamic (GitHub)",
+   "url": "https://github.com/akkomron/uzslr-isolated-dynamic",
+   "licenseFinding": "Repozitoriyda LICENSE fayli yoʻq. README: 50 ta izolyatsiyalangan belgi, 10 ishtirokchi (yozma rozilik), CNN-Transformer, ~87% test aniqligi (muallif maʼlumoti, mustaqil tekshirilmagan). PyTorch vaznlari (.pth) mavjud.",
+   "reuseStatus": "permission-required",
+   "checkedAt": "2026-11-28",
+   "notes": "Litsenziyasiz kod/vazn/maʼlumotni qayta ishlatib boʻlmaydi. Muallifdan ruxsat va litsenziya soʻralsa — izolyatsiyalangan belgilarni tanish uchun nomzod."
+  }
+ ]
+}
